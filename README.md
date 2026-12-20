@@ -79,6 +79,7 @@
 | [0542-01-matrix](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0542-01-matrix) |
 | [0788-rotated-digits](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0788-rotated-digits) |
 | [0907-sum-of-subarray-minimums](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0907-sum-of-subarray-minimums) |
+| [0931-minimum-falling-path-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0931-minimum-falling-path-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -136,6 +137,7 @@
 | [0542-01-matrix](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0542-01-matrix) |
 | [0860-lemonade-change](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0860-lemonade-change) |
 | [0907-sum-of-subarray-minimums](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0907-sum-of-subarray-minimums) |
+| [0931-minimum-falling-path-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1020-number-of-enclaves) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -320,6 +322,7 @@
 | [0063-unique-paths-ii](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0063-unique-paths-ii) |
 | [0200-number-of-islands](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0542-01-matrix) |
+| [0931-minimum-falling-path-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1020-number-of-enclaves](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1020-number-of-enclaves) |
 ## Enumeration
 |  |
