@@ -4,7 +4,7 @@ public:
       int n = grid.size();
     int m = grid[0].size();
 
-    // 2D DP array
+  
     vector<vector<int>> dp(n, vector<int>(m, 0));
 
     for (int i = 0; i < n; i++) {
