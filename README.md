@@ -80,6 +80,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0198-house-robber) |
+| [0416-partition-equal-subset-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0542-01-matrix](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0542-01-matrix) |
 | [0788-rotated-digits](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0788-rotated-digits) |
 | [0907-sum-of-subarray-minimums](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0907-sum-of-subarray-minimums) |
@@ -140,6 +141,7 @@
 | [0200-number-of-islands](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0200-number-of-islands) |
 | [0216-combination-sum-iii](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0216-combination-sum-iii) |
 | [0283-move-zeroes](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0283-move-zeroes) |
+| [0416-partition-equal-subset-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0455-assign-cookies](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0496-next-greater-element-i) |
@@ -383,4 +385,12 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
