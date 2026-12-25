@@ -85,6 +85,7 @@
 | [0788-rotated-digits](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0788-rotated-digits) |
 | [0907-sum-of-subarray-minimums](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0931-minimum-falling-path-sum) |
+| [1049-last-stone-weight-ii](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1463-cherry-pickup-ii) |
 ## Breadth-First Search
@@ -152,6 +153,7 @@
 | [0931-minimum-falling-path-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1020-number-of-enclaves) |
+| [1049-last-stone-weight-ii](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1463-cherry-pickup-ii](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1463-cherry-pickup-ii) |
@@ -389,8 +391,10 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/MUKUL-PRASAD-SIGH/DSA/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
